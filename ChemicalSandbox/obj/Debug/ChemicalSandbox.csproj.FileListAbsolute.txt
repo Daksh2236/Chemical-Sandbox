@@ -1,9 +1,0 @@
-C:\Users\daksh\Documents\ChemicalSandbox\ChemicalSandbox\obj\Debug\ChemicalSandbox.csproj.AssemblyReference.cache
-C:\Users\daksh\Documents\ChemicalSandbox\ChemicalSandbox\obj\Debug\ChemicalSandbox.Properties.Resources.resources
-C:\Users\daksh\Documents\ChemicalSandbox\ChemicalSandbox\obj\Debug\ChemicalSandbox.csproj.GenerateResource.cache
-C:\Users\daksh\Documents\ChemicalSandbox\ChemicalSandbox\obj\Debug\ChemicalSandbox.csproj.CoreCompileInputs.cache
-C:\Users\daksh\Documents\ChemicalSandbox\ChemicalSandbox\bin\Debug\ChemicalSandbox.exe.config
-C:\Users\daksh\Documents\ChemicalSandbox\ChemicalSandbox\bin\Debug\ChemicalSandbox.exe
-C:\Users\daksh\Documents\ChemicalSandbox\ChemicalSandbox\bin\Debug\ChemicalSandbox.pdb
-C:\Users\daksh\Documents\ChemicalSandbox\ChemicalSandbox\obj\Debug\ChemicalSandbox.exe
-C:\Users\daksh\Documents\ChemicalSandbox\ChemicalSandbox\obj\Debug\ChemicalSandbox.pdb

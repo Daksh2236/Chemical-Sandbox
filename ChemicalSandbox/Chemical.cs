@@ -11,7 +11,8 @@ namespace ChemicalSandbox
     // and for the products a reaction makes.
     public class Chemical
     {
-        public string Name { get; set; }
+        // Used to find this chemical's texts in the Strings files, e.g. "Water" -> "Water_Name"
+        public string Id { get; set; }
         public string Formula { get; set; }
 
         // "solid", "liquid", "solution" or "gas"
@@ -25,8 +26,30 @@ namespace ChemicalSandbox
 
         // typical pH, or null if it doesn't apply (solids, gases)
         public double? Ph { get; set; }
-        public string Color { get; set; }
-        public string Properties { get; set; }
+
+        // The colour shown in the colour box
+        public System.Drawing.Color DisplayColor { get; set; } = System.Drawing.Color.White;
+
+        // These texts come from the Strings files, in the current language.
+        public string Name
+        {
+            get { return Lang.Get(Id + "_Name"); }
+        }
+
+        public string Color
+        {
+            get { return Lang.Get(Id + "_Color"); }
+        }
+
+        public string Properties
+        {
+            get { return Lang.Get(Id + "_Properties"); }
+        }
+
+        public string StateName
+        {
+            get { return Lang.Get("State_" + State); }
+        }
 
         public bool IsSolid
         {
@@ -53,16 +76,18 @@ namespace ChemicalSandbox
 
         public string GetInfo()
         {
-            string info = "Formula: " + Formula + "\n" + "State: " + State + "\n" + "Molar mass: " + MolarMass + " g/mol\n";
+            string info = string.Format(Lang.Get("Info_Formula"), Formula) + "\n"
+                        + string.Format(Lang.Get("Info_State"), StateName) + "\n"
+                        + string.Format(Lang.Get("Info_MolarMass"), MolarMass) + "\n";
             if (State == "solution")
-                info += "Concentration: " + Concentration + " mol/L\n";
+                info += string.Format(Lang.Get("Info_Concentration"), Concentration) + "\n";
             if (Ph != null)
-                info += "pH: about " + Ph + "\n";
-            info += "Colour: " + Color + "\n" + Properties;
+                info += string.Format(Lang.Get("Info_Ph"), Ph) + "\n";
+            info += string.Format(Lang.Get("Info_Color"), Color) + "\n" + Properties;
             return info;
         }
 
-        // This is what the dropdown lists show.
+        // This is what the drop-down lists show.
         public override string ToString()
         {
             return Name + " (" + Formula + ")";

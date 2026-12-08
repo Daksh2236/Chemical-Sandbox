@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="App_Title" xml:space="preserve">
+    <value>Chemical Sandbox</value>
+  </data>
+  <data name="UI_Search" xml:space="preserve">
+    <value>Buscar:</value>
+  </data>
+  <data name="UI_Chemical1" xml:space="preserve">
+    <value>Sustancia química 1</value>
+  </data>
+  <data name="UI_Chemical2" xml:space="preserve">
+    <value>Sustancia química 2</value>
+  </data>
+  <data name="UI_Amount" xml:space="preserve">
+    <value>Cantidad:</value>
+  </data>
+  <data name="UI_Mix" xml:space="preserve">
+    <value>&amp;Mezclar</value>
+  </data>
+  <data name="UI_Swap" xml:space="preserve">
+    <value>&amp;Intercambiar</value>
+  </data>
+  <data name="UI_Clear" xml:space="preserve">
+    <value>&amp;Borrar</value>
+  </data>
+  <data name="UI_Heat" xml:space="preserve">
+    <value>&amp;Calentar la mezcla</value>
+  </data>
+  <data name="UI_History" xml:space="preserve">
+    <value>Historial</value>
+  </data>
+  <data name="UI_ClearHistory" xml:space="preserve">
+    <value>Borrar &amp;historial</value>
+  </data>
+  <data name="UI_Result" xml:space="preserve">
+    <value>Resultado</value>
+  </data>
+  <data name="UI_Color" xml:space="preserve">
+    <value>Color:</value>
+  </data>
+  <data name="UI_Language" xml:space="preserve">
+    <value>Idioma:</value>
+  </data>
+  <data name="UI_About" xml:space="preserve">
+    <value>&amp;Acerca de</value>
+  </data>
+  <data name="UI_Open" xml:space="preserve">
+    <value>Abri&amp;r...</value>
+  </data>
+  <data name="UI_Save" xml:space="preserve">
+    <value>&amp;Guardar...</value>
+  </data>
+  <data name="UI_TextFiles" xml:space="preserve">
+    <value>Archivo de texto (*.txt)|*.txt</value>
+  </data>
+  <data name="UI_DefaultFileName" xml:space="preserve">
+    <value>Resultado Chemical Sandbox.txt</value>
+  </data>
+  <data name="Msg_MissingChemical_Title" xml:space="preserve">
+    <value>Falta una sustancia</value>
+  </data>
+  <data name="Msg_MissingChemical" xml:space="preserve">
+    <value>Elija dos sustancias de las listas.</value>
+  </data>
+  <data name="Msg_InvalidAmount_Title" xml:space="preserve">
+    <value>Cantidad no válida</value>
+  </data>
+  <data name="Msg_InvalidAmount" xml:space="preserve">
+    <value>Introduzca cantidades mayores que cero.</value>
+  </data>
+  <data name="Msg_HistoryNotSaved_Title" xml:space="preserve">
+    <value>Historial no guardado</value>
+  </data>
+  <data name="Msg_HistoryNotSaved" xml:space="preserve">
+    <value>No se pudo guardar el historial en un archivo.</value>
+  </data>
+  <data name="Msg_ClearHistory_Title" xml:space="preserve">
+    <value>Borrar historial</value>
+  </data>
+  <data name="Msg_ClearHistory" xml:space="preserve">
+    <value>¿Borrar todas las mezclas anteriores?</value>
+  </data>
+  <data name="Msg_NothingToSave_Title" xml:space="preserve">
+    <value>Nada que guardar</value>
+  </data>
+  <data name="Msg_NothingToSave" xml:space="preserve">
+    <value>Primero haga una mezcla.</value>
+  </data>
+  <data name="Msg_Saved_Title" xml:space="preserve">
+    <value>Resultado guardado</value>
+  </data>
+  <data name="Msg_Saved" xml:space="preserve">
+    <value>Resultado guardado en {0}</value>
+  </data>
+  <data name="Msg_About_Title" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="Msg_About" xml:space="preserve">
+    <value>Chemical Sandbox
+Versión 1.1
+
+Por Chen, Mohammad y Daksh
+Desarrollo de aplicaciones, otoño 2026</value>
+  </data>
+  <data name="Info_Formula" xml:space="preserve">
+    <value>Fórmula: {0}</value>
+  </data>
+  <data name="Info_State" xml:space="preserve">
+    <value>Estado: {0}</value>
+  </data>
+  <data name="Info_MolarMass" xml:space="preserve">
+    <value>Masa molar: {0} g/mol</value>
+  </data>
+  <data name="Info_Concentration" xml:space="preserve">
+    <value>Concentración: {0} mol/L</value>
+  </data>
+  <data name="Info_Ph" xml:space="preserve">
+    <value>pH: aproximadamente {0}</value>
+  </data>
+  <data name="Info_Color" xml:space="preserve">
+    <value>Color: {0}</value>
+  </data>
+  <data name="State_solid" xml:space="preserve">
+    <value>sólido</value>
+  </data>
+  <data name="State_liquid" xml:space="preserve">
+    <value>líquido</value>
+  </data>
+  <data name="State_solution" xml:space="preserve">
+    <value>disolución</value>
+  </data>
+  <data name="State_gas" xml:space="preserve">
+    <value>gas</value>
+  </data>
+  <data name="Ph_StronglyAcidic" xml:space="preserve">
+    <value>muy ácido</value>
+  </data>
+  <data name="Ph_Acidic" xml:space="preserve">
+    <value>ácido</value>
+  </data>
+  <data name="Ph_Neutral" xml:space="preserve">
+    <value>neutro</value>
+  </data>
+  <data name="Ph_Basic" xml:space="preserve">
+    <value>básico</value>
+  </data>
+  <data name="Ph_StronglyBasic" xml:space="preserve">
+    <value>muy básico</value>
+  </data>
+  <data name="Report_WhatWentIn" xml:space="preserve">
+    <value>LO QUE SE MEZCLÓ</value>
+  </data>
+  <data name="Report_Heated" xml:space="preserve">
+    <value>(calentado)</value>
+  </data>
+  <data name="Report_NeedsHeat" xml:space="preserve">
+    <value>NECESITA CALOR</value>
+  </data>
+  <data name="Report_OnlyWhenHeated" xml:space="preserve">
+    <value>Estas dos sustancias solo reaccionan si se calientan: {0} y {1}.</value>
+  </data>
+  <data name="Report_Input" xml:space="preserve">
+    <value>{0}: {1} {2} = {3} mol</value>
+  </data>
+  <data name="Report_NameColor" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Report_TickHeat" xml:space="preserve">
+    <value>Marque «Calentar la mezcla» y vuelva a mezclar.</value>
+  </data>
+  <data name="Report_TotalVolume" xml:space="preserve">
+    <value>Volumen total: aproximadamente {0} mL</value>
+  </data>
+  <data name="Report_Reaction" xml:space="preserve">
+    <value>REACCIÓN: {0}</value>
+  </data>
+  <data name="Report_WhatYouSee" xml:space="preserve">
+    <value>Lo que se vería: {0}</value>
+  </data>
+  <data name="Report_Why" xml:space="preserve">
+    <value>Por qué: {0}</value>
+  </data>
+  <data name="Report_HeatFaster" xml:space="preserve">
+    <value>Calentar acelera esta reacción, pero los productos son los mismos.</value>
+  </data>
+  <data name="Report_Reactants" xml:space="preserve">
+    <value>REACTIVOS</value>
+  </data>
+  <data name="Report_UsedUp" xml:space="preserve">
+    <value>{0}: {1} mol, se gasta por completo (reactivo limitante)</value>
+  </data>
+  <data name="Report_LeftOver" xml:space="preserve">
+    <value>{0}: {1} mol, sobran {2} mol</value>
+  </data>
+  <data name="Report_Products" xml:space="preserve">
+    <value>PRODUCTOS</value>
+  </data>
+  <data name="Report_AmountMade" xml:space="preserve">
+    <value>Cantidad producida: {0} mol = {1} g</value>
+  </data>
+  <data name="Report_StateColor" xml:space="preserve">
+    <value>Estado: {0}, color: {1}</value>
+  </data>
+  <data name="Report_NewSolution" xml:space="preserve">
+    <value>LA NUEVA DISOLUCIÓN</value>
+  </data>
+  <data name="Report_WhatIsLeft" xml:space="preserve">
+    <value>LO QUE QUEDA</value>
+  </data>
+  <data name="Report_Looks" xml:space="preserve">
+    <value>Aspecto: {0}</value>
+  </data>
+  <data name="Report_PhNoLiquid" xml:space="preserve">
+    <value>pH: no se aplica (no hay líquido)</value>
+  </data>
+  <data name="Report_PhExtraHCl" xml:space="preserve">
+    <value>pH: aproximadamente {0} ({1}, porque sobra HCl)</value>
+  </data>
+  <data name="Report_PhExtraNaOH" xml:space="preserve">
+    <value>pH: aproximadamente {0} ({1}, porque sobra NaOH)</value>
+  </data>
+  <data name="Report_PhMoreAcidic" xml:space="preserve">
+    <value>pH: menor que {0} (más ácido), porque sobra un reactivo: {1}</value>
+  </data>
+  <data name="Report_PhMoreBasic" xml:space="preserve">
+    <value>pH: mayor que {0} (más básico), porque sobra un reactivo: {1}</value>
+  </data>
+  <data name="Report_Ph" xml:space="preserve">
+    <value>pH: aproximadamente {0} ({1})</value>
+  </data>
+  <data name="Report_NoReaction" xml:space="preserve">
+    <value>NO HAY REACCIÓN</value>
+  </data>
+  <data name="Report_SameChemical" xml:space="preserve">
+    <value>Las dos son: {0}. Solo hay más de la misma sustancia.</value>
+  </data>
+  <data name="Report_Dilution" xml:space="preserve">
+    <value>NO HAY REACCIÓN: dilución</value>
+  </data>
+  <data name="Report_WaterNoReact" xml:space="preserve">
+    <value>El agua no reacciona con esta sustancia ({0}).</value>
+  </data>
+  <data name="Report_DilutionExplain" xml:space="preserve">
+    <value>La misma cantidad de {0} se reparte en más líquido: la disolución es más débil y su pH se acerca a 7.</value>
+  </data>
+  <data name="Report_SolidInWater" xml:space="preserve">
+    <value>El sólido simplemente queda en el agua (o se disuelve en ella).</value>
+  </data>
+  <data name="Report_Mixture" xml:space="preserve">
+    <value>LA MEZCLA</value>
+  </data>
+  <data name="Report_InWater" xml:space="preserve">
+    <value>{0} en agua</value>
+  </data>
+  <data name="Report_ColorInWater" xml:space="preserve">
+    <value>{0} ({1} en agua)</value>
+  </data>
+  <data name="Report_NotInData" xml:space="preserve">
+    <value>NO ESTÁ EN NUESTROS DATOS</value>
+  </data>
+  <data name="Report_NotIncluded" xml:space="preserve">
+    <value>Esta combinación no está incluida en Chemical Sandbox.</value>
+  </data>
+  <data name="Report_RealLab" xml:space="preserve">
+    <value>Eso no significa que no pasaría nada en un laboratorio real.</value>
+  </data>
+  <data name="Water_Name" xml:space="preserve">
+    <value>Agua</value>
+  </data>
+  <data name="Water_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="Water_Properties" xml:space="preserve">
+    <value>Líquido transparente y sin olor. Hierve a 100 °C. Disuelve muchas sales.</value>
+  </data>
+  <data name="HydrochloricAcid_Name" xml:space="preserve">
+    <value>Ácido clorhídrico</value>
+  </data>
+  <data name="HydrochloricAcid_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="HydrochloricAcid_Properties" xml:space="preserve">
+    <value>Ácido fuerte. Corrosivo. Reacciona con metales, carbonatos y bases.</value>
+  </data>
+  <data name="SodiumHydroxide_Name" xml:space="preserve">
+    <value>Hidróxido de sodio</value>
+  </data>
+  <data name="SodiumHydroxide_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="SodiumHydroxide_Properties" xml:space="preserve">
+    <value>Base fuerte (álcali). Corrosivo y resbaladizo al tacto. Neutraliza los ácidos.</value>
+  </data>
+  <data name="AceticAcid_Name" xml:space="preserve">
+    <value>Ácido acético (vinagre)</value>
+  </data>
+  <data name="AceticAcid_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="AceticAcid_Properties" xml:space="preserve">
+    <value>Ácido débil que da al vinagre su sabor y olor agrios.</value>
+  </data>
+  <data name="SodiumBicarbonate_Name" xml:space="preserve">
+    <value>Bicarbonato de sodio</value>
+  </data>
+  <data name="SodiumBicarbonate_Color" xml:space="preserve">
+    <value>polvo blanco</value>
+  </data>
+  <data name="SodiumBicarbonate_Properties" xml:space="preserve">
+    <value>Se usa en repostería. Burbujea con los ácidos. Ligeramente básico en agua.</value>
+  </data>
+  <data name="CalciumCarbonate_Name" xml:space="preserve">
+    <value>Carbonato de calcio (tiza)</value>
+  </data>
+  <data name="CalciumCarbonate_Color" xml:space="preserve">
+    <value>blanco</value>
+  </data>
+  <data name="CalciumCarbonate_Properties" xml:space="preserve">
+    <value>Componente principal de la tiza, la caliza y el mármol. No se disuelve en agua. Burbujea con los ácidos.</value>
+  </data>
+  <data name="Magnesium_Name" xml:space="preserve">
+    <value>Magnesio</value>
+  </data>
+  <data name="Magnesium_Color" xml:space="preserve">
+    <value>metal gris plateado</value>
+  </data>
+  <data name="Magnesium_Properties" xml:space="preserve">
+    <value>Metal ligero y muy reactivo. Arde con una llama blanca brillante.</value>
+  </data>
+  <data name="Zinc_Name" xml:space="preserve">
+    <value>Zinc</value>
+  </data>
+  <data name="Zinc_Color" xml:space="preserve">
+    <value>metal gris azulado</value>
+  </data>
+  <data name="Zinc_Properties" xml:space="preserve">
+    <value>Se usa para proteger el acero del óxido (galvanizado). Reacciona de forma constante con los ácidos.</value>
+  </data>
+  <data name="Iron_Name" xml:space="preserve">
+    <value>Hierro</value>
+  </data>
+  <data name="Iron_Color" xml:space="preserve">
+    <value>metal gris oscuro</value>
+  </data>
+  <data name="Iron_Properties" xml:space="preserve">
+    <value>Metal magnético, componente principal del acero. Se oxida con el aire húmedo.</value>
+  </data>
+  <data name="Copper_Name" xml:space="preserve">
+    <value>Cobre</value>
+  </data>
+  <data name="Copper_Color" xml:space="preserve">
+    <value>metal marrón rojizo</value>
+  </data>
+  <data name="Copper_Properties" xml:space="preserve">
+    <value>Metal poco reactivo y muy buen conductor de la electricidad. No reacciona con ácidos diluidos.</value>
+  </data>
+  <data name="CopperSulfate_Name" xml:space="preserve">
+    <value>Sulfato de cobre(II)</value>
+  </data>
+  <data name="CopperSulfate_Color" xml:space="preserve">
+    <value>azul intenso</value>
+  </data>
+  <data name="CopperSulfate_Properties" xml:space="preserve">
+    <value>Azul por los iones de cobre. Nocivo si se ingiere y tóxico para la vida acuática.</value>
+  </data>
+  <data name="SilverNitrate_Name" xml:space="preserve">
+    <value>Nitrato de plata</value>
+  </data>
+  <data name="SilverNitrate_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="SilverNitrate_Properties" xml:space="preserve">
+    <value>Se usa para detectar iones cloruro. Mancha la piel de negro.</value>
+  </data>
+  <data name="SodiumChloride_Name" xml:space="preserve">
+    <value>Cloruro de sodio (agua salada)</value>
+  </data>
+  <data name="SodiumChloride_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="SodiumChloride_Properties" xml:space="preserve">
+    <value>Sal de mesa disuelta en agua. Neutra.</value>
+  </data>
+  <data name="LeadNitrate_Name" xml:space="preserve">
+    <value>Nitrato de plomo(II)</value>
+  </data>
+  <data name="LeadNitrate_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="LeadNitrate_Properties" xml:space="preserve">
+    <value>Sal tóxica de metal pesado. Forma sólidos de color con los iones yoduro.</value>
+  </data>
+  <data name="PotassiumIodide_Name" xml:space="preserve">
+    <value>Yoduro de potasio</value>
+  </data>
+  <data name="PotassiumIodide_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="PotassiumIodide_Properties" xml:space="preserve">
+    <value>Fuente de iones yoduro. Se añade a la sal de mesa (sal yodada).</value>
+  </data>
+  <data name="BariumChloride_Name" xml:space="preserve">
+    <value>Cloruro de bario</value>
+  </data>
+  <data name="BariumChloride_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="BariumChloride_Properties" xml:space="preserve">
+    <value>Tóxico si se ingiere. Se usa para detectar iones sulfato.</value>
+  </data>
+  <data name="SodiumSulfate_Name" xml:space="preserve">
+    <value>Sulfato de sodio</value>
+  </data>
+  <data name="SodiumSulfate_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="SodiumSulfate_Properties" xml:space="preserve">
+    <value>Sal neutra usada en detergentes y en la fabricación de papel.</value>
+  </data>
+  <data name="Sulfur_Name" xml:space="preserve">
+    <value>Azufre</value>
+  </data>
+  <data name="Sulfur_Color" xml:space="preserve">
+    <value>polvo amarillo</value>
+  </data>
+  <data name="Sulfur_Properties" xml:space="preserve">
+    <value>No metal amarillo y quebradizo. Arde con una llama azul. Reacciona con los metales al calentarse.</value>
+  </data>
+  <data name="SaltProduct_Name" xml:space="preserve">
+    <value>Cloruro de sodio</value>
+  </data>
+  <data name="SaltProduct_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="SaltProduct_Properties" xml:space="preserve">
+    <value>Sal de mesa disuelta. Neutra.</value>
+  </data>
+  <data name="WaterProduct_Name" xml:space="preserve">
+    <value>Agua</value>
+  </data>
+  <data name="WaterProduct_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="WaterProduct_Properties" xml:space="preserve">
+    <value>Pasa a formar parte de la disolución.</value>
+  </data>
+  <data name="CarbonDioxide_Name" xml:space="preserve">
+    <value>Dióxido de carbono</value>
+  </data>
+  <data name="CarbonDioxide_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="CarbonDioxide_Properties" xml:space="preserve">
+    <value>Se escapa en forma de burbujas. Enturbia el agua de cal.</value>
+  </data>
+  <data name="Hydrogen_Name" xml:space="preserve">
+    <value>Hidrógeno</value>
+  </data>
+  <data name="Hydrogen_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="Hydrogen_Properties" xml:space="preserve">
+    <value>El gas más ligero. Arde con un pequeño «pop».</value>
+  </data>
+  <data name="SodiumAcetate_Name" xml:space="preserve">
+    <value>Acetato de sodio</value>
+  </data>
+  <data name="SodiumAcetate_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="SodiumAcetate_Properties" xml:space="preserve">
+    <value>Sal ligeramente básica. Se usa en calentadores de manos reutilizables.</value>
+  </data>
+  <data name="CalciumChloride_Name" xml:space="preserve">
+    <value>Cloruro de calcio</value>
+  </data>
+  <data name="CalciumChloride_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="CalciumChloride_Properties" xml:space="preserve">
+    <value>Se usa para derretir el hielo de las carreteras.</value>
+  </data>
+  <data name="MagnesiumChloride_Name" xml:space="preserve">
+    <value>Cloruro de magnesio</value>
+  </data>
+  <data name="MagnesiumChloride_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="MagnesiumChloride_Properties" xml:space="preserve">
+    <value>Sal soluble presente en el agua de mar.</value>
+  </data>
+  <data name="ZincChloride_Name" xml:space="preserve">
+    <value>Cloruro de zinc</value>
+  </data>
+  <data name="ZincChloride_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="ZincChloride_Properties" xml:space="preserve">
+    <value>Sal soluble. Ligeramente ácida en agua.</value>
+  </data>
+  <data name="IronSulfate_Name" xml:space="preserve">
+    <value>Sulfato de hierro(II)</value>
+  </data>
+  <data name="IronSulfate_Color" xml:space="preserve">
+    <value>verde pálido</value>
+  </data>
+  <data name="IronSulfate_Properties" xml:space="preserve">
+    <value>Se usa como suplemento de hierro y como abono para plantas.</value>
+  </data>
+  <data name="ZincSulfate_Name" xml:space="preserve">
+    <value>Sulfato de zinc</value>
+  </data>
+  <data name="ZincSulfate_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="ZincSulfate_Properties" xml:space="preserve">
+    <value>Se usa como suplemento de zinc.</value>
+  </data>
+  <data name="CopperMetal_Name" xml:space="preserve">
+    <value>Cobre</value>
+  </data>
+  <data name="CopperMetal_Color" xml:space="preserve">
+    <value>marrón rojizo</value>
+  </data>
+  <data name="CopperMetal_Properties" xml:space="preserve">
+    <value>Se forma como capa o polvo sobre el otro metal.</value>
+  </data>
+  <data name="SilverChloride_Name" xml:space="preserve">
+    <value>Cloruro de plata</value>
+  </data>
+  <data name="SilverChloride_Color" xml:space="preserve">
+    <value>blanco</value>
+  </data>
+  <data name="SilverChloride_Properties" xml:space="preserve">
+    <value>No se disuelve en agua (un precipitado). Se oscurece con la luz del sol.</value>
+  </data>
+  <data name="SodiumNitrate_Name" xml:space="preserve">
+    <value>Nitrato de sodio</value>
+  </data>
+  <data name="SodiumNitrate_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="SodiumNitrate_Properties" xml:space="preserve">
+    <value>Sal soluble usada en fertilizantes.</value>
+  </data>
+  <data name="CopperHydroxide_Name" xml:space="preserve">
+    <value>Hidróxido de cobre(II)</value>
+  </data>
+  <data name="CopperHydroxide_Color" xml:space="preserve">
+    <value>azul pálido</value>
+  </data>
+  <data name="CopperHydroxide_Properties" xml:space="preserve">
+    <value>Sólido gelatinoso que no se disuelve en agua (un precipitado).</value>
+  </data>
+  <data name="SodiumSulfateProduct_Name" xml:space="preserve">
+    <value>Sulfato de sodio</value>
+  </data>
+  <data name="SodiumSulfateProduct_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="SodiumSulfateProduct_Properties" xml:space="preserve">
+    <value>Sal neutra, permanece disuelta.</value>
+  </data>
+  <data name="LeadIodide_Name" xml:space="preserve">
+    <value>Yoduro de plomo(II)</value>
+  </data>
+  <data name="LeadIodide_Color" xml:space="preserve">
+    <value>amarillo intenso</value>
+  </data>
+  <data name="LeadIodide_Properties" xml:space="preserve">
+    <value>Sólido tóxico que no se disuelve en agua fría (un precipitado).</value>
+  </data>
+  <data name="PotassiumNitrate_Name" xml:space="preserve">
+    <value>Nitrato de potasio</value>
+  </data>
+  <data name="PotassiumNitrate_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="PotassiumNitrate_Properties" xml:space="preserve">
+    <value>Sal soluble usada en fertilizantes.</value>
+  </data>
+  <data name="BariumSulfate_Name" xml:space="preserve">
+    <value>Sulfato de bario</value>
+  </data>
+  <data name="BariumSulfate_Color" xml:space="preserve">
+    <value>blanco</value>
+  </data>
+  <data name="BariumSulfate_Properties" xml:space="preserve">
+    <value>Extremadamente insoluble. Se usa en las «papillas de bario» para radiografías.</value>
+  </data>
+  <data name="IronSulfide_Name" xml:space="preserve">
+    <value>Sulfuro de hierro(II)</value>
+  </data>
+  <data name="IronSulfide_Color" xml:space="preserve">
+    <value>negro</value>
+  </data>
+  <data name="IronSulfide_Properties" xml:space="preserve">
+    <value>Sólido negro. No es magnético, a diferencia del hierro. Desprende un gas con olor a huevo podrido con los ácidos.</value>
+  </data>
+  <data name="ZincSulfide_Name" xml:space="preserve">
+    <value>Sulfuro de zinc</value>
+  </data>
+  <data name="ZincSulfide_Color" xml:space="preserve">
+    <value>blanco</value>
+  </data>
+  <data name="ZincSulfide_Properties" xml:space="preserve">
+    <value>Sólido blanco. Brilla con luz UV y se usa en pinturas que brillan en la oscuridad.</value>
+  </data>
+  <data name="HClNaOH_Type" xml:space="preserve">
+    <value>Neutralización</value>
+  </data>
+  <data name="HClNaOH_Observation" xml:space="preserve">
+    <value>Ningún cambio visible, pero la mezcla se calienta.</value>
+  </data>
+  <data name="HClNaOH_Explanation" xml:space="preserve">
+    <value>Los iones hidrógeno del ácido se unen a los iones hidróxido de la base para formar agua. Solo queda sal disuelta.</value>
+  </data>
+  <data name="HClNaOH_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="VinegarNaOH_Type" xml:space="preserve">
+    <value>Neutralización</value>
+  </data>
+  <data name="VinegarNaOH_Observation" xml:space="preserve">
+    <value>Ningún cambio visible. La mezcla se calienta un poco.</value>
+  </data>
+  <data name="VinegarNaOH_Explanation" xml:space="preserve">
+    <value>La base neutraliza el ácido débil. El acetato de sodio que queda es ligeramente básico, así que el pH termina un poco por encima de 7.</value>
+  </data>
+  <data name="VinegarNaOH_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="BakingSodaVinegar_Type" xml:space="preserve">
+    <value>Ácido + carbonato</value>
+  </data>
+  <data name="BakingSodaVinegar_Observation" xml:space="preserve">
+    <value>Mucha efervescencia mientras escapa el dióxido de carbono. El polvo desaparece.</value>
+  </data>
+  <data name="BakingSodaVinegar_Explanation" xml:space="preserve">
+    <value>Los ácidos reaccionan con los carbonatos y forman una sal, agua y dióxido de carbono. Es el clásico experimento del «volcán».</value>
+  </data>
+  <data name="BakingSodaVinegar_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="BakingSodaHCl_Type" xml:space="preserve">
+    <value>Ácido + carbonato</value>
+  </data>
+  <data name="BakingSodaHCl_Observation" xml:space="preserve">
+    <value>Efervescencia rápida. El polvo se disuelve.</value>
+  </data>
+  <data name="BakingSodaHCl_Explanation" xml:space="preserve">
+    <value>Es el mismo tipo de reacción que el bicarbonato con vinagre, pero más rápida porque el ácido clorhídrico es un ácido fuerte. Los antiácidos funcionan así.</value>
+  </data>
+  <data name="BakingSodaHCl_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="ChalkHCl_Type" xml:space="preserve">
+    <value>Ácido + carbonato</value>
+  </data>
+  <data name="ChalkHCl_Observation" xml:space="preserve">
+    <value>Efervescencia constante. La tiza desaparece poco a poco.</value>
+  </data>
+  <data name="ChalkHCl_Explanation" xml:space="preserve">
+    <value>Cada carbonato de calcio necesita dos HCl; por eso la ecuación tiene un 2. La lluvia ácida daña las estatuas de mármol de la misma manera.</value>
+  </data>
+  <data name="ChalkHCl_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="MagnesiumHCl_Type" xml:space="preserve">
+    <value>Metal + ácido</value>
+  </data>
+  <data name="MagnesiumHCl_Observation" xml:space="preserve">
+    <value>Burbujeo rápido. El metal desaparece y la mezcla se calienta.</value>
+  </data>
+  <data name="MagnesiumHCl_Explanation" xml:space="preserve">
+    <value>El magnesio es más reactivo que el hidrógeno, así que ocupa su lugar en el ácido. Se libera hidrógeno gaseoso.</value>
+  </data>
+  <data name="MagnesiumHCl_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="ZincHCl_Type" xml:space="preserve">
+    <value>Metal + ácido</value>
+  </data>
+  <data name="ZincHCl_Observation" xml:space="preserve">
+    <value>Burbujeo constante alrededor del zinc.</value>
+  </data>
+  <data name="ZincHCl_Explanation" xml:space="preserve">
+    <value>El zinc es más reactivo que el hidrógeno, así que lo sustituye en el ácido. Es más lento que con el magnesio porque el zinc es menos reactivo.</value>
+  </data>
+  <data name="ZincHCl_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="IronCopperSulfate_Type" xml:space="preserve">
+    <value>Desplazamiento</value>
+  </data>
+  <data name="IronCopperSulfate_Observation" xml:space="preserve">
+    <value>Cobre marrón rojizo cubre el hierro. El color azul se aclara hasta un verde pálido.</value>
+  </data>
+  <data name="IronCopperSulfate_Explanation" xml:space="preserve">
+    <value>El hierro es más reactivo que el cobre, así que desplaza al cobre de su compuesto.</value>
+  </data>
+  <data name="IronCopperSulfate_Color" xml:space="preserve">
+    <value>verde pálido</value>
+  </data>
+  <data name="ZincCopperSulfate_Type" xml:space="preserve">
+    <value>Desplazamiento</value>
+  </data>
+  <data name="ZincCopperSulfate_Observation" xml:space="preserve">
+    <value>El zinc se vuelve marrón rojizo y la disolución azul se vuelve incolora.</value>
+  </data>
+  <data name="ZincCopperSulfate_Explanation" xml:space="preserve">
+    <value>El zinc es más reactivo que el cobre, así que lo sustituye. El color azul desaparece porque los iones de cobre se convierten en cobre metálico.</value>
+  </data>
+  <data name="ZincCopperSulfate_Color" xml:space="preserve">
+    <value>incoloro</value>
+  </data>
+  <data name="SilverNitrateSalt_Type" xml:space="preserve">
+    <value>Precipitación</value>
+  </data>
+  <data name="SilverNitrateSalt_Observation" xml:space="preserve">
+    <value>Se forma enseguida un sólido blanco y espeso.</value>
+  </data>
+  <data name="SilverNitrateSalt_Explanation" xml:space="preserve">
+    <value>El cloruro de plata no se disuelve en agua, por eso aparece como un sólido (un precipitado). Es la prueba habitual de los iones cloruro.</value>
+  </data>
+  <data name="SilverNitrateSalt_Color" xml:space="preserve">
+    <value>líquido incoloro con un sólido blanco</value>
+  </data>
+  <data name="CopperSulfateNaOH_Type" xml:space="preserve">
+    <value>Precipitación</value>
+  </data>
+  <data name="CopperSulfateNaOH_Observation" xml:space="preserve">
+    <value>Se forma un sólido azul pálido y gelatinoso, y el líquido pierde su color.</value>
+  </data>
+  <data name="CopperSulfateNaOH_Explanation" xml:space="preserve">
+    <value>Los iones de cobre se unen a los iones hidróxido para formar hidróxido de cobre, que no se disuelve. El color pasa del líquido al sólido.</value>
+  </data>
+  <data name="CopperSulfateNaOH_Color" xml:space="preserve">
+    <value>líquido incoloro con un sólido azul pálido</value>
+  </data>
+  <data name="LeadNitrateKI_Type" xml:space="preserve">
+    <value>Precipitación</value>
+  </data>
+  <data name="LeadNitrateKI_Observation" xml:space="preserve">
+    <value>Aparece al instante un sólido amarillo intenso.</value>
+  </data>
+  <data name="LeadNitrateKI_Explanation" xml:space="preserve">
+    <value>Cada ion plomo necesita dos iones yoduro para formar yoduro de plomo, que no se disuelve en agua fría.</value>
+  </data>
+  <data name="LeadNitrateKI_Color" xml:space="preserve">
+    <value>líquido incoloro con un sólido amarillo intenso</value>
+  </data>
+  <data name="BariumChlorideSodiumSulfate_Type" xml:space="preserve">
+    <value>Precipitación</value>
+  </data>
+  <data name="BariumChlorideSodiumSulfate_Observation" xml:space="preserve">
+    <value>Un sólido blanco y fino enturbia el líquido.</value>
+  </data>
+  <data name="BariumChlorideSodiumSulfate_Explanation" xml:space="preserve">
+    <value>El sulfato de bario es una de las sales menos solubles que existen. Es la prueba habitual de los iones sulfato.</value>
+  </data>
+  <data name="BariumChlorideSodiumSulfate_Color" xml:space="preserve">
+    <value>líquido incoloro con un sólido blanco</value>
+  </data>
+  <data name="IronSulfur_Type" xml:space="preserve">
+    <value>Síntesis (necesita calor)</value>
+  </data>
+  <data name="IronSulfur_Observation" xml:space="preserve">
+    <value>La mezcla se pone al rojo vivo y sigue brillando aunque se retire el calor. Se forma un sólido negro.</value>
+  </data>
+  <data name="IronSulfur_Explanation" xml:space="preserve">
+    <value>Hace falta calor para iniciar la reacción, pero después la reacción produce su propio calor. El hierro y el azufre se unen para formar sulfuro de hierro(II), que no es magnético.</value>
+  </data>
+  <data name="IronSulfur_Color" xml:space="preserve">
+    <value>sólido negro</value>
+  </data>
+  <data name="ZincSulfur_Type" xml:space="preserve">
+    <value>Síntesis (necesita calor)</value>
+  </data>
+  <data name="ZincSulfur_Observation" xml:space="preserve">
+    <value>Un destello brillante y nubes de humo. Queda un sólido blanco. (Demasiado violenta para la mayoría de los laboratorios escolares.)</value>
+  </data>
+  <data name="ZincSulfur_Explanation" xml:space="preserve">
+    <value>Una vez calentados, el zinc y el azufre se combinan muy rápido y desprenden mucho calor, formando sulfuro de zinc.</value>
+  </data>
+  <data name="ZincSulfur_Color" xml:space="preserve">
+    <value>sólido blanco</value>
+  </data>
+  <data name="CopperHCl_Reason" xml:space="preserve">
+    <value>El cobre es menos reactivo que el hidrógeno, así que no puede sustituirlo en el ácido.</value>
+  </data>
+  <data name="CopperVinegar_Reason" xml:space="preserve">
+    <value>El cobre es menos reactivo que el hidrógeno, así que no reacciona con ácidos diluidos.</value>
+  </data>
+  <data name="CopperNaOH_Reason" xml:space="preserve">
+    <value>El cobre no reacciona con álcalis como el hidróxido de sodio.</value>
+  </data>
+  <data name="SaltKI_Reason" xml:space="preserve">
+    <value>Todas las sales nuevas posibles son solubles, así que los iones simplemente siguen disueltos.</value>
+  </data>
+  <data name="SaltSodiumSulfate_Reason" xml:space="preserve">
+    <value>Las dos son sales de sodio solubles. No se puede formar ninguna sustancia nueva.</value>
+  </data>
+</root>

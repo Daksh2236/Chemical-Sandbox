@@ -21,6 +21,8 @@ namespace ChemicalSandbox
 
         private void InitializeComponent()
         {
+            searchLabel = new Label();
+            SearchBox = new TextBox();
             chemical1GroupBox = new GroupBox();
             Chemical1Box = new ComboBox();
             amount1Label = new Label();
@@ -35,16 +37,42 @@ namespace ChemicalSandbox
             Info2Text = new Label();
             MixButton = new Button();
             ClearButton = new Button();
+            SwapButton = new Button();
+            HeatCheckBox = new CheckBox();
             historyGroupBox = new GroupBox();
             HistoryList = new ListBox();
+            ClearHistoryButton = new Button();
             resultGroupBox = new GroupBox();
+            colorLabel = new Label();
+            ColorBox = new TextBox();
+            languageLabel = new Label();
+            LanguageBox = new ComboBox();
             ResultBox = new TextBox();
+            AboutButton = new Button();
+            OpenButton = new Button();
             SaveButton = new Button();
             chemical1GroupBox.SuspendLayout();
             chemical2GroupBox.SuspendLayout();
             historyGroupBox.SuspendLayout();
             resultGroupBox.SuspendLayout();
             SuspendLayout();
+            //
+            // searchLabel
+            //
+            searchLabel.AutoSize = true;
+            searchLabel.Location = new Point(12, 15);
+            searchLabel.Name = "searchLabel";
+            searchLabel.Size = new Size(45, 15);
+            searchLabel.TabIndex = 0;
+            searchLabel.Text = "Search:";
+            //
+            // SearchBox
+            //
+            SearchBox.Location = new Point(70, 12);
+            SearchBox.Name = "SearchBox";
+            SearchBox.Size = new Size(262, 23);
+            SearchBox.TabIndex = 1;
+            SearchBox.TextChanged += SearchBox_TextChanged;
             //
             // chemical1GroupBox
             //
@@ -53,10 +81,10 @@ namespace ChemicalSandbox
             chemical1GroupBox.Controls.Add(Amount1Box);
             chemical1GroupBox.Controls.Add(Unit1Label);
             chemical1GroupBox.Controls.Add(Info1Text);
-            chemical1GroupBox.Location = new Point(12, 12);
+            chemical1GroupBox.Location = new Point(12, 42);
             chemical1GroupBox.Name = "chemical1GroupBox";
             chemical1GroupBox.Size = new Size(320, 190);
-            chemical1GroupBox.TabIndex = 0;
+            chemical1GroupBox.TabIndex = 2;
             chemical1GroupBox.TabStop = false;
             chemical1GroupBox.Text = "Chemical 1";
             //
@@ -108,10 +136,10 @@ namespace ChemicalSandbox
             chemical2GroupBox.Controls.Add(Amount2Box);
             chemical2GroupBox.Controls.Add(Unit2Label);
             chemical2GroupBox.Controls.Add(Info2Text);
-            chemical2GroupBox.Location = new Point(12, 208);
+            chemical2GroupBox.Location = new Point(12, 238);
             chemical2GroupBox.Name = "chemical2GroupBox";
             chemical2GroupBox.Size = new Size(320, 190);
-            chemical2GroupBox.TabIndex = 1;
+            chemical2GroupBox.TabIndex = 3;
             chemical2GroupBox.TabStop = false;
             chemical2GroupBox.Text = "Chemical 2";
             //
@@ -158,32 +186,53 @@ namespace ChemicalSandbox
             //
             // MixButton
             //
-            MixButton.Location = new Point(12, 404);
+            MixButton.Location = new Point(12, 434);
             MixButton.Name = "MixButton";
             MixButton.Size = new Size(90, 28);
-            MixButton.TabIndex = 2;
+            MixButton.TabIndex = 4;
             MixButton.Text = "&Mix";
             MixButton.UseVisualStyleBackColor = true;
             MixButton.Click += MixButton_Click;
             //
             // ClearButton
             //
-            ClearButton.Location = new Point(108, 404);
+            ClearButton.Location = new Point(204, 434);
             ClearButton.Name = "ClearButton";
             ClearButton.Size = new Size(90, 28);
-            ClearButton.TabIndex = 3;
+            ClearButton.TabIndex = 6;
             ClearButton.Text = "&Clear";
             ClearButton.UseVisualStyleBackColor = true;
             ClearButton.Click += ClearButton_Click;
+            //
+            // SwapButton
+            //
+            SwapButton.Location = new Point(108, 434);
+            SwapButton.Name = "SwapButton";
+            SwapButton.Size = new Size(90, 28);
+            SwapButton.TabIndex = 5;
+            SwapButton.Text = "S&wap";
+            SwapButton.UseVisualStyleBackColor = true;
+            SwapButton.Click += SwapButton_Click;
+            //
+            // HeatCheckBox
+            //
+            HeatCheckBox.AutoSize = true;
+            HeatCheckBox.Location = new Point(14, 470);
+            HeatCheckBox.Name = "HeatCheckBox";
+            HeatCheckBox.Size = new Size(120, 19);
+            HeatCheckBox.TabIndex = 7;
+            HeatCheckBox.Text = "&Heat the mixture";
+            HeatCheckBox.UseVisualStyleBackColor = true;
             //
             // historyGroupBox
             //
             historyGroupBox.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             historyGroupBox.Controls.Add(HistoryList);
-            historyGroupBox.Location = new Point(12, 438);
+            historyGroupBox.Controls.Add(ClearHistoryButton);
+            historyGroupBox.Location = new Point(12, 496);
             historyGroupBox.Name = "historyGroupBox";
-            historyGroupBox.Size = new Size(320, 150);
-            historyGroupBox.TabIndex = 4;
+            historyGroupBox.Size = new Size(320, 172);
+            historyGroupBox.TabIndex = 8;
             historyGroupBox.TabStop = false;
             historyGroupBox.Text = "History";
             //
@@ -197,37 +246,115 @@ namespace ChemicalSandbox
             HistoryList.TabIndex = 0;
             HistoryList.SelectedIndexChanged += HistoryList_SelectedIndexChanged;
             //
+            // ClearHistoryButton
+            //
+            ClearHistoryButton.Dock = DockStyle.Bottom;
+            ClearHistoryButton.Name = "ClearHistoryButton";
+            ClearHistoryButton.Size = new Size(314, 28);
+            ClearHistoryButton.TabIndex = 1;
+            ClearHistoryButton.Text = "Clear histor&y";
+            ClearHistoryButton.UseVisualStyleBackColor = true;
+            ClearHistoryButton.Click += ClearHistoryButton_Click;
+            //
             // resultGroupBox
             //
             resultGroupBox.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            resultGroupBox.Controls.Add(colorLabel);
+            resultGroupBox.Controls.Add(ColorBox);
+            resultGroupBox.Controls.Add(languageLabel);
+            resultGroupBox.Controls.Add(LanguageBox);
             resultGroupBox.Controls.Add(ResultBox);
+            resultGroupBox.Controls.Add(AboutButton);
+            resultGroupBox.Controls.Add(OpenButton);
             resultGroupBox.Controls.Add(SaveButton);
             resultGroupBox.Location = new Point(344, 12);
             resultGroupBox.Name = "resultGroupBox";
-            resultGroupBox.Size = new Size(624, 576);
-            resultGroupBox.TabIndex = 5;
+            resultGroupBox.Size = new Size(624, 656);
+            resultGroupBox.TabIndex = 9;
             resultGroupBox.TabStop = false;
             resultGroupBox.Text = "Result";
+            //
+            // colorLabel
+            //
+            colorLabel.AutoSize = true;
+            colorLabel.Location = new Point(10, 25);
+            colorLabel.Name = "colorLabel";
+            colorLabel.Size = new Size(95, 15);
+            colorLabel.TabIndex = 0;
+            colorLabel.Text = "Solution colour:";
+            //
+            // ColorBox
+            //
+            ColorBox.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            ColorBox.Location = new Point(110, 22);
+            ColorBox.Name = "ColorBox";
+            ColorBox.ReadOnly = true;
+            ColorBox.Size = new Size(294, 23);
+            ColorBox.TabIndex = 1;
+            ColorBox.TabStop = false;
+            //
+            // languageLabel
+            //
+            languageLabel.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            languageLabel.Location = new Point(410, 25);
+            languageLabel.Name = "languageLabel";
+            languageLabel.Size = new Size(84, 15);
+            languageLabel.TabIndex = 6;
+            languageLabel.Text = "Language:";
+            languageLabel.TextAlign = ContentAlignment.MiddleRight;
+            //
+            // LanguageBox
+            //
+            LanguageBox.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            LanguageBox.DropDownStyle = ComboBoxStyle.DropDownList;
+            LanguageBox.FormattingEnabled = true;
+            LanguageBox.Location = new Point(500, 22);
+            LanguageBox.Name = "LanguageBox";
+            LanguageBox.Size = new Size(114, 23);
+            LanguageBox.TabIndex = 7;
+            LanguageBox.SelectedIndexChanged += LanguageBox_SelectedIndexChanged;
             //
             // ResultBox
             //
             ResultBox.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             ResultBox.Font = new Font("Consolas", 10F);
-            ResultBox.Location = new Point(10, 22);
+            ResultBox.Location = new Point(10, 52);
             ResultBox.Multiline = true;
             ResultBox.Name = "ResultBox";
             ResultBox.ReadOnly = true;
             ResultBox.ScrollBars = ScrollBars.Vertical;
-            ResultBox.Size = new Size(604, 505);
-            ResultBox.TabIndex = 0;
+            ResultBox.Size = new Size(604, 555);
+            ResultBox.TabIndex = 2;
+            //
+            // AboutButton
+            //
+            AboutButton.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            AboutButton.Location = new Point(10, 617);
+            AboutButton.Name = "AboutButton";
+            AboutButton.Size = new Size(90, 28);
+            AboutButton.TabIndex = 5;
+            AboutButton.Text = "&About";
+            AboutButton.UseVisualStyleBackColor = true;
+            AboutButton.Click += AboutButton_Click;
+            //
+            // OpenButton
+            //
+            OpenButton.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            OpenButton.Location = new Point(348, 617);
+            OpenButton.Name = "OpenButton";
+            OpenButton.Size = new Size(130, 28);
+            OpenButton.TabIndex = 3;
+            OpenButton.Text = "&Open result...";
+            OpenButton.UseVisualStyleBackColor = true;
+            OpenButton.Click += OpenButton_Click;
             //
             // SaveButton
             //
             SaveButton.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
-            SaveButton.Location = new Point(484, 537);
+            SaveButton.Location = new Point(484, 617);
             SaveButton.Name = "SaveButton";
             SaveButton.Size = new Size(130, 28);
-            SaveButton.TabIndex = 1;
+            SaveButton.TabIndex = 4;
             SaveButton.Text = "&Save result...";
             SaveButton.UseVisualStyleBackColor = true;
             SaveButton.Click += SaveButton_Click;
@@ -237,14 +364,18 @@ namespace ChemicalSandbox
             AcceptButton = MixButton;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(980, 600);
+            ClientSize = new Size(980, 680);
+            Controls.Add(searchLabel);
+            Controls.Add(SearchBox);
             Controls.Add(chemical1GroupBox);
             Controls.Add(chemical2GroupBox);
             Controls.Add(MixButton);
             Controls.Add(ClearButton);
+            Controls.Add(SwapButton);
+            Controls.Add(HeatCheckBox);
             Controls.Add(historyGroupBox);
             Controls.Add(resultGroupBox);
-            MinimumSize = new Size(800, 540);
+            MinimumSize = new Size(800, 720);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Chemical Sandbox";
@@ -257,10 +388,13 @@ namespace ChemicalSandbox
             resultGroupBox.ResumeLayout(false);
             resultGroupBox.PerformLayout();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
+        private Label searchLabel;
+        private TextBox SearchBox;
         private GroupBox chemical1GroupBox;
         private ComboBox Chemical1Box;
         private Label amount1Label;
@@ -275,10 +409,19 @@ namespace ChemicalSandbox
         private Label Info2Text;
         private Button MixButton;
         private Button ClearButton;
+        private Button SwapButton;
+        private CheckBox HeatCheckBox;
         private GroupBox historyGroupBox;
         private ListBox HistoryList;
+        private Button ClearHistoryButton;
         private GroupBox resultGroupBox;
+        private Label colorLabel;
+        private TextBox ColorBox;
+        private Label languageLabel;
+        private ComboBox LanguageBox;
         private TextBox ResultBox;
+        private Button AboutButton;
+        private Button OpenButton;
         private Button SaveButton;
     }
 }

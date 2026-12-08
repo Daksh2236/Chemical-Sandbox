@@ -1,598 +1,565 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
+using System.Drawing;
+using System.Globalization;
 using System.Text;
-using System.Threading.Tasks;
 
 namespace ChemicalSandbox
 {
 
     // All the chemistry data used by the app.
-    // Molar masses, concentrations, pH values and colours are typical values for school lab solutions.
+    // Only the numbers and formulas are here. The words (names, colours, descriptions) are in
+    // Strings.resx (English), Strings.fr.resx (French) and Strings.es.resx (Spanish),
+    // under keys that start with each Id, for example "Water_Name" or "HClNaOH_Explanation".
+    // Molar masses, concentrations and pH values are typical values for school lab solutions.
     public static class ChemicalData
     {
         // Chemicals the user can pick:
 
         public static Chemical Water = new Chemical
         {
-            Name = "Water",
+            Id = "Water",
             Formula = "H₂O",
             State = "liquid",
             MolarMass = 18.02,
-            Ph = 7,
-            Color = "colourless",
-            Properties = "Clear, odourless liquid. Boils at 100 °C. Dissolves many salts."
+            Ph = 7
         };
 
         public static Chemical HydrochloricAcid = new Chemical
         {
-            Name = "Hydrochloric acid",
+            Id = "HydrochloricAcid",
             Formula = "HCl",
             State = "solution",
             MolarMass = 36.46,
-            Concentration = 1.0,
-            Ph = 0,
-            Color = "colourless",
-            Properties = "Strong acid. Corrosive. Reacts with metals, carbonates and bases."
+            Concentration = 1,
+            Ph = 0
         };
 
         public static Chemical SodiumHydroxide = new Chemical
         {
-            Name = "Sodium hydroxide",
+            Id = "SodiumHydroxide",
             Formula = "NaOH",
             State = "solution",
-            MolarMass = 40.00,
-            Concentration = 1.0,
-            Ph = 14,
-            Color = "colourless",
-            Properties = "Strong base (alkali). Corrosive and feels soapy. Neutralizes acids."
+            MolarMass = 40,
+            Concentration = 1,
+            Ph = 14
         };
 
         public static Chemical AceticAcid = new Chemical
         {
-            Name = "Acetic acid (vinegar)",
+            Id = "AceticAcid",
             Formula = "CH₃COOH",
             State = "solution",
             MolarMass = 60.05,
             Concentration = 0.8,
-            Ph = 2.4,
-            Color = "colourless",
-            Properties = "Weak acid that gives vinegar its sour taste and smell."
+            Ph = 2.4
         };
 
         public static Chemical SodiumBicarbonate = new Chemical
         {
-            Name = "Sodium bicarbonate (baking soda)",
+            Id = "SodiumBicarbonate",
             Formula = "NaHCO₃",
             State = "solid",
-            MolarMass = 84.01,
-            Color = "white powder",
-            Properties = "Used in baking. Fizzes with acids. Mildly basic when dissolved in water."
+            MolarMass = 84.01
         };
 
         public static Chemical CalciumCarbonate = new Chemical
         {
-            Name = "Calcium carbonate (chalk)",
+            Id = "CalciumCarbonate",
             Formula = "CaCO₃",
             State = "solid",
-            MolarMass = 100.09,
-            Color = "white",
-            Properties = "Main part of chalk, limestone and marble. Does not dissolve in water. Fizzes with acids."
+            MolarMass = 100.09
         };
 
         public static Chemical Magnesium = new Chemical
         {
-            Name = "Magnesium",
+            Id = "Magnesium",
             Formula = "Mg",
             State = "solid",
             MolarMass = 24.31,
-            Color = "silvery grey metal",
-            Properties = "Light, very reactive metal. Burns with a bright white flame."
+            DisplayColor = Color.Silver
         };
 
         public static Chemical Zinc = new Chemical
         {
-            Name = "Zinc",
+            Id = "Zinc",
             Formula = "Zn",
             State = "solid",
             MolarMass = 65.38,
-            Color = "bluish-grey metal",
-            Properties = "Used to coat steel so it doesn't rust (galvanizing). Reacts steadily with acids."
+            DisplayColor = Color.LightSteelBlue
         };
 
         public static Chemical Iron = new Chemical
         {
-            Name = "Iron",
+            Id = "Iron",
             Formula = "Fe",
             State = "solid",
             MolarMass = 55.85,
-            Color = "dark grey metal",
-            Properties = "Magnetic metal, the main part of steel. Rusts in damp air."
+            DisplayColor = Color.DimGray
         };
 
         public static Chemical Copper = new Chemical
         {
-            Name = "Copper",
+            Id = "Copper",
             Formula = "Cu",
             State = "solid",
             MolarMass = 63.55,
-            Color = "reddish-brown metal",
-            Properties = "Unreactive metal and a very good conductor of electricity. Does not react with dilute acids."
+            DisplayColor = Color.Peru
         };
 
         public static Chemical CopperSulfate = new Chemical
         {
-            Name = "Copper(II) sulfate",
+            Id = "CopperSulfate",
             Formula = "CuSO₄",
             State = "solution",
             MolarMass = 159.61,
             Concentration = 0.5,
             Ph = 4,
-            Color = "bright blue",
-            Properties = "Blue because of the copper ions. Harmful if swallowed and toxic to water life."
+            DisplayColor = Color.DeepSkyBlue
         };
 
         public static Chemical SilverNitrate = new Chemical
         {
-            Name = "Silver nitrate",
+            Id = "SilverNitrate",
             Formula = "AgNO₃",
             State = "solution",
             MolarMass = 169.87,
             Concentration = 0.1,
-            Ph = 6,
-            Color = "colourless",
-            Properties = "Used to test for chloride ions. Stains skin black."
+            Ph = 6
         };
 
         public static Chemical SodiumChloride = new Chemical
         {
-            Name = "Sodium chloride (salt water)",
+            Id = "SodiumChloride",
             Formula = "NaCl",
             State = "solution",
             MolarMass = 58.44,
-            Concentration = 1.0,
-            Ph = 7,
-            Color = "colourless",
-            Properties = "Table salt dissolved in water. Neutral."
+            Concentration = 1,
+            Ph = 7
         };
 
         public static Chemical LeadNitrate = new Chemical
         {
-            Name = "Lead(II) nitrate",
+            Id = "LeadNitrate",
             Formula = "Pb(NO₃)₂",
             State = "solution",
             MolarMass = 331.2,
             Concentration = 0.1,
-            Ph = 4,
-            Color = "colourless",
-            Properties = "Toxic heavy-metal salt. Forms coloured solids with iodide ions."
+            Ph = 4
         };
 
         public static Chemical PotassiumIodide = new Chemical
         {
-            Name = "Potassium iodide",
+            Id = "PotassiumIodide",
             Formula = "KI",
             State = "solution",
-            MolarMass = 166.00,
+            MolarMass = 166,
             Concentration = 0.5,
-            Ph = 7,
-            Color = "colourless",
-            Properties = "Source of iodide ions. Added to table salt as 'iodized salt'."
+            Ph = 7
         };
 
         public static Chemical BariumChloride = new Chemical
         {
-            Name = "Barium chloride",
+            Id = "BariumChloride",
             Formula = "BaCl₂",
             State = "solution",
             MolarMass = 208.23,
             Concentration = 0.5,
-            Ph = 7,
-            Color = "colourless",
-            Properties = "Toxic if swallowed. Used to test for sulfate ions."
+            Ph = 7
         };
 
         public static Chemical SodiumSulfate = new Chemical
         {
-            Name = "Sodium sulfate",
+            Id = "SodiumSulfate",
             Formula = "Na₂SO₄",
             State = "solution",
             MolarMass = 142.04,
             Concentration = 0.5,
-            Ph = 7,
-            Color = "colourless",
-            Properties = "Neutral salt used in detergents and paper-making."
+            Ph = 7
         };
 
-        // The list shown in the dropdowns.
-        public static List<Chemical> Chemicals = new List<Chemical>
-    {
-        Water, HydrochloricAcid, SodiumHydroxide, AceticAcid, SodiumBicarbonate, CalciumCarbonate, Magnesium, Zinc, Iron, Copper, CopperSulfate, SilverNitrate, SodiumChloride, LeadNitrate, PotassiumIodide, BariumChloride, SodiumSulfate
-    };
+        public static Chemical Sulfur = new Chemical
+        {
+            Id = "Sulfur",
+            Formula = "S",
+            State = "solid",
+            MolarMass = 32.06,
+            DisplayColor = Color.Yellow
+        };
 
-        // Products (only made by reactions, not in the dropdowns):
+        public static List<Chemical> Chemicals = new List<Chemical>
+        {
+            Water, HydrochloricAcid, SodiumHydroxide, AceticAcid, SodiumBicarbonate, CalciumCarbonate, Magnesium, Zinc, Iron, Copper, CopperSulfate, SilverNitrate, SodiumChloride, LeadNitrate, PotassiumIodide, BariumChloride, SodiumSulfate, Sulfur
+        };
+
+        // Products (only made by reactions, not in the lists):
 
         static Chemical SaltProduct = new Chemical
         {
-            Name = "Sodium chloride",
+            Id = "SaltProduct",
             Formula = "NaCl",
             State = "solution",
-            MolarMass = 58.44,
-            Color = "colourless",
-            Properties = "Table salt, dissolved. Neutral."
+            MolarMass = 58.44
         };
 
         static Chemical WaterProduct = new Chemical
         {
-            Name = "Water",
+            Id = "WaterProduct",
             Formula = "H₂O",
             State = "liquid",
-            MolarMass = 18.02,
-            Color = "colourless",
-            Properties = "Becomes part of the solution."
+            MolarMass = 18.02
         };
 
         static Chemical CarbonDioxide = new Chemical
         {
-            Name = "Carbon dioxide",
+            Id = "CarbonDioxide",
             Formula = "CO₂",
             State = "gas",
-            MolarMass = 44.01,
-            Color = "colourless",
-            Properties = "Escapes as bubbles. Turns limewater milky."
+            MolarMass = 44.01
         };
 
         static Chemical Hydrogen = new Chemical
         {
-            Name = "Hydrogen",
+            Id = "Hydrogen",
             Formula = "H₂",
             State = "gas",
-            MolarMass = 2.016,
-            Color = "colourless",
-            Properties = "Lightest gas. Burns with a squeaky 'pop'."
+            MolarMass = 2.016
         };
 
         static Chemical SodiumAcetate = new Chemical
         {
-            Name = "Sodium acetate",
+            Id = "SodiumAcetate",
             Formula = "CH₃COONa",
             State = "solution",
-            MolarMass = 82.03,
-            Color = "colourless",
-            Properties = "Weakly basic salt. Used in reusable hand warmers."
+            MolarMass = 82.03
         };
 
         static Chemical CalciumChloride = new Chemical
         {
-            Name = "Calcium chloride",
+            Id = "CalciumChloride",
             Formula = "CaCl₂",
             State = "solution",
-            MolarMass = 110.98,
-            Color = "colourless",
-            Properties = "Used to melt ice on roads."
+            MolarMass = 110.98
         };
 
         static Chemical MagnesiumChloride = new Chemical
         {
-            Name = "Magnesium chloride",
+            Id = "MagnesiumChloride",
             Formula = "MgCl₂",
             State = "solution",
-            MolarMass = 95.21,
-            Color = "colourless",
-            Properties = "Soluble salt found in sea water."
+            MolarMass = 95.21
         };
 
         static Chemical ZincChloride = new Chemical
         {
-            Name = "Zinc chloride",
+            Id = "ZincChloride",
             Formula = "ZnCl₂",
             State = "solution",
-            MolarMass = 136.29,
-            Color = "colourless",
-            Properties = "Soluble salt. Slightly acidic in water."
+            MolarMass = 136.29
         };
 
         static Chemical IronSulfate = new Chemical
         {
-            Name = "Iron(II) sulfate",
+            Id = "IronSulfate",
             Formula = "FeSO₄",
             State = "solution",
-            MolarMass = 151.91,
-            Color = "pale green",
-            Properties = "Used as an iron supplement and as plant food."
+            MolarMass = 151.91
         };
 
         static Chemical ZincSulfate = new Chemical
         {
-            Name = "Zinc sulfate",
+            Id = "ZincSulfate",
             Formula = "ZnSO₄",
             State = "solution",
-            MolarMass = 161.47,
-            Color = "colourless",
-            Properties = "Used as a zinc supplement."
+            MolarMass = 161.47
         };
 
         static Chemical CopperMetal = new Chemical
         {
-            Name = "Copper",
+            Id = "CopperMetal",
             Formula = "Cu",
             State = "solid",
-            MolarMass = 63.55,
-            Color = "reddish-brown",
-            Properties = "Forms as a coating or powder on the other metal."
+            MolarMass = 63.55
         };
 
         static Chemical SilverChloride = new Chemical
         {
-            Name = "Silver chloride",
+            Id = "SilverChloride",
             Formula = "AgCl",
             State = "solid",
-            MolarMass = 143.32,
-            Color = "white",
-            Properties = "Does not dissolve in water (a precipitate). Darkens in sunlight."
+            MolarMass = 143.32
         };
 
         static Chemical SodiumNitrate = new Chemical
         {
-            Name = "Sodium nitrate",
+            Id = "SodiumNitrate",
             Formula = "NaNO₃",
             State = "solution",
-            MolarMass = 84.99,
-            Color = "colourless",
-            Properties = "Soluble salt used in fertilizers."
+            MolarMass = 84.99
         };
 
         static Chemical CopperHydroxide = new Chemical
         {
-            Name = "Copper(II) hydroxide",
+            Id = "CopperHydroxide",
             Formula = "Cu(OH)₂",
             State = "solid",
-            MolarMass = 97.56,
-            Color = "pale blue",
-            Properties = "Jelly-like solid that does not dissolve in water (a precipitate)."
+            MolarMass = 97.56
         };
 
         static Chemical SodiumSulfateProduct = new Chemical
         {
-            Name = "Sodium sulfate",
+            Id = "SodiumSulfateProduct",
             Formula = "Na₂SO₄",
             State = "solution",
-            MolarMass = 142.04,
-            Color = "colourless",
-            Properties = "Neutral salt, stays dissolved."
+            MolarMass = 142.04
         };
 
         static Chemical LeadIodide = new Chemical
         {
-            Name = "Lead(II) iodide",
+            Id = "LeadIodide",
             Formula = "PbI₂",
             State = "solid",
-            MolarMass = 461.01,
-            Color = "bright yellow",
-            Properties = "Toxic solid that does not dissolve in cold water (a precipitate)."
+            MolarMass = 461.01
         };
 
         static Chemical PotassiumNitrate = new Chemical
         {
-            Name = "Potassium nitrate",
+            Id = "PotassiumNitrate",
             Formula = "KNO₃",
             State = "solution",
-            MolarMass = 101.10,
-            Color = "colourless",
-            Properties = "Soluble salt used in fertilizers."
+            MolarMass = 101.1
         };
 
         static Chemical BariumSulfate = new Chemical
         {
-            Name = "Barium sulfate",
+            Id = "BariumSulfate",
             Formula = "BaSO₄",
             State = "solid",
-            MolarMass = 233.39,
-            Color = "white",
-            Properties = "Extremely insoluble. Used in 'barium meals' for X-rays."
+            MolarMass = 233.39
+        };
+
+        static Chemical IronSulfide = new Chemical
+        {
+            Id = "IronSulfide",
+            Formula = "FeS",
+            State = "solid",
+            MolarMass = 87.91
+        };
+
+        static Chemical ZincSulfide = new Chemical
+        {
+            Id = "ZincSulfide",
+            Formula = "ZnS",
+            State = "solid",
+            MolarMass = 97.47
         };
 
         // Reactions:
 
         public static List<Reaction> Reactions = new List<Reaction>
-    {
-        new Reaction
         {
-            Reactant1 = HydrochloricAcid, Coefficient1 = 1, Reactant2 = SodiumHydroxide, Coefficient2 = 1,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = SaltProduct, Coefficient = 1 },
-                new Product { Chemical = WaterProduct, Coefficient = 1 }
+                Id = "HClNaOH",
+                Reactant1 = HydrochloricAcid, Coefficient1 = 1, Reactant2 = SodiumHydroxide, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = SaltProduct, Coefficient = 1 },
+                    new Product { Chemical = WaterProduct, Coefficient = 1 }
+                },
+                Equation = "HCl + NaOH → NaCl + H₂O",
+                ProductPh = 7
             },
-            Equation = "HCl + NaOH → NaCl + H₂O",
-            Type = "Neutralization",
-            Observation = "No visible change, but the mixture gets warm.",
-            Explanation = "Hydrogen ions from the acid join hydroxide ions from the base to make water. Only dissolved salt is left.",
-            ProductPh = 7, SolutionColor = "colourless"
-        },
-        new Reaction
-        {
-            Reactant1 = AceticAcid, Coefficient1 = 1, Reactant2 = SodiumHydroxide, Coefficient2 = 1,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = SodiumAcetate, Coefficient = 1 },
-                new Product { Chemical = WaterProduct, Coefficient = 1 }
+                Id = "VinegarNaOH",
+                Reactant1 = AceticAcid, Coefficient1 = 1, Reactant2 = SodiumHydroxide, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = SodiumAcetate, Coefficient = 1 },
+                    new Product { Chemical = WaterProduct, Coefficient = 1 }
+                },
+                Equation = "CH₃COOH + NaOH → CH₃COONa + H₂O",
+                ProductPh = 9
             },
-            Equation = "CH₃COOH + NaOH → CH₃COONa + H₂O",
-            Type = "Neutralization",
-            Observation = "No visible change. The mixture warms slightly.",
-            Explanation = "The base neutralizes the weak acid. The sodium acetate left over is slightly basic, so the pH ends up a little above 7.",
-            ProductPh = 9, SolutionColor = "colourless"
-        },
-        new Reaction
-        {
-            Reactant1 = SodiumBicarbonate, Coefficient1 = 1, Reactant2 = AceticAcid, Coefficient2 = 1,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = SodiumAcetate, Coefficient = 1 },
-                new Product { Chemical = WaterProduct, Coefficient = 1 },
-                new Product { Chemical = CarbonDioxide, Coefficient = 1 }
+                Id = "BakingSodaVinegar",
+                Reactant1 = SodiumBicarbonate, Coefficient1 = 1, Reactant2 = AceticAcid, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = SodiumAcetate, Coefficient = 1 },
+                    new Product { Chemical = WaterProduct, Coefficient = 1 },
+                    new Product { Chemical = CarbonDioxide, Coefficient = 1 }
+                },
+                Equation = "NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂",
+                ProductPh = 8
             },
-            Equation = "NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂",
-            Type = "Acid + carbonate",
-            Observation = "Lots of fizzing as carbon dioxide gas escapes. The powder disappears.",
-            Explanation = "Acids react with carbonates to make a salt, water and carbon dioxide. This is the classic 'volcano' experiment.",
-            ProductPh = 8, SolutionColor = "colourless"
-        },
-        new Reaction
-        {
-            Reactant1 = SodiumBicarbonate, Coefficient1 = 1, Reactant2 = HydrochloricAcid, Coefficient2 = 1,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = SaltProduct, Coefficient = 1 },
-                new Product { Chemical = WaterProduct, Coefficient = 1 },
-                new Product { Chemical = CarbonDioxide, Coefficient = 1 }
+                Id = "BakingSodaHCl",
+                Reactant1 = SodiumBicarbonate, Coefficient1 = 1, Reactant2 = HydrochloricAcid, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = SaltProduct, Coefficient = 1 },
+                    new Product { Chemical = WaterProduct, Coefficient = 1 },
+                    new Product { Chemical = CarbonDioxide, Coefficient = 1 }
+                },
+                Equation = "NaHCO₃ + HCl → NaCl + H₂O + CO₂",
+                ProductPh = 6
             },
-            Equation = "NaHCO₃ + HCl → NaCl + H₂O + CO₂",
-            Type = "Acid + carbonate",
-            Observation = "Fast fizzing. The powder dissolves.",
-            Explanation = "The same kind of reaction as baking soda and vinegar, but faster because hydrochloric acid is a strong acid. Antacid tablets work this way.",
-            ProductPh = 6, SolutionColor = "colourless"
-        },
-        new Reaction
-        {
-            Reactant1 = CalciumCarbonate, Coefficient1 = 1, Reactant2 = HydrochloricAcid, Coefficient2 = 2,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = CalciumChloride, Coefficient = 1 },
-                new Product { Chemical = WaterProduct, Coefficient = 1 },
-                new Product { Chemical = CarbonDioxide, Coefficient = 1 }
+                Id = "ChalkHCl",
+                Reactant1 = CalciumCarbonate, Coefficient1 = 1, Reactant2 = HydrochloricAcid, Coefficient2 = 2,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = CalciumChloride, Coefficient = 1 },
+                    new Product { Chemical = WaterProduct, Coefficient = 1 },
+                    new Product { Chemical = CarbonDioxide, Coefficient = 1 }
+                },
+                Equation = "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+                ProductPh = 6
             },
-            Equation = "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
-            Type = "Acid + carbonate",
-            Observation = "Steady fizzing. The chalk slowly disappears.",
-            Explanation = "Each calcium carbonate needs two HCl, which is why the equation has a 2. Acid rain damages marble statues the same way.",
-            ProductPh = 6, SolutionColor = "colourless"
-        },
-        new Reaction
-        {
-            Reactant1 = Magnesium, Coefficient1 = 1, Reactant2 = HydrochloricAcid, Coefficient2 = 2,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = MagnesiumChloride, Coefficient = 1 },
-                new Product { Chemical = Hydrogen, Coefficient = 1 }
+                Id = "MagnesiumHCl",
+                Reactant1 = Magnesium, Coefficient1 = 1, Reactant2 = HydrochloricAcid, Coefficient2 = 2,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = MagnesiumChloride, Coefficient = 1 },
+                    new Product { Chemical = Hydrogen, Coefficient = 1 }
+                },
+                Equation = "Mg + 2HCl → MgCl₂ + H₂",
+                ProductPh = 7
             },
-            Equation = "Mg + 2HCl → MgCl₂ + H₂",
-            Type = "Metal + acid",
-            Observation = "Fast bubbling. The metal disappears and the mixture gets hot.",
-            Explanation = "Magnesium is more reactive than hydrogen, so it takes hydrogen's place in the acid. Hydrogen gas is released.",
-            ProductPh = 7, SolutionColor = "colourless"
-        },
-        new Reaction
-        {
-            Reactant1 = Zinc, Coefficient1 = 1, Reactant2 = HydrochloricAcid, Coefficient2 = 2,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = ZincChloride, Coefficient = 1 },
-                new Product { Chemical = Hydrogen, Coefficient = 1 }
+                Id = "ZincHCl",
+                Reactant1 = Zinc, Coefficient1 = 1, Reactant2 = HydrochloricAcid, Coefficient2 = 2,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = ZincChloride, Coefficient = 1 },
+                    new Product { Chemical = Hydrogen, Coefficient = 1 }
+                },
+                Equation = "Zn + 2HCl → ZnCl₂ + H₂",
+                ProductPh = 5
             },
-            Equation = "Zn + 2HCl → ZnCl₂ + H₂",
-            Type = "Metal + acid",
-            Observation = "Steady bubbling from the zinc.",
-            Explanation = "Zinc is more reactive than hydrogen, so it replaces hydrogen in the acid. It is slower than magnesium because zinc is less reactive.",
-            ProductPh = 5, SolutionColor = "colourless"
-        },
-        new Reaction
-        {
-            Reactant1 = Iron, Coefficient1 = 1, Reactant2 = CopperSulfate, Coefficient2 = 1,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = IronSulfate, Coefficient = 1 },
-                new Product { Chemical = CopperMetal, Coefficient = 1 }
+                Id = "IronCopperSulfate",
+                Reactant1 = Iron, Coefficient1 = 1, Reactant2 = CopperSulfate, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = IronSulfate, Coefficient = 1 },
+                    new Product { Chemical = CopperMetal, Coefficient = 1 }
+                },
+                Equation = "Fe + CuSO₄ → FeSO₄ + Cu",
+                ProductPh = 4,
+                DisplayColor = Color.PaleGreen
             },
-            Equation = "Fe + CuSO₄ → FeSO₄ + Cu",
-            Type = "Displacement",
-            Observation = "Reddish-brown copper coats the iron. The blue colour fades to pale green.",
-            Explanation = "Iron is more reactive than copper, so it pushes the copper out of its compound.",
-            ProductPh = 4, SolutionColor = "pale green"
-        },
-        new Reaction
-        {
-            Reactant1 = Zinc, Coefficient1 = 1, Reactant2 = CopperSulfate, Coefficient2 = 1,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = ZincSulfate, Coefficient = 1 },
-                new Product { Chemical = CopperMetal, Coefficient = 1 }
+                Id = "ZincCopperSulfate",
+                Reactant1 = Zinc, Coefficient1 = 1, Reactant2 = CopperSulfate, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = ZincSulfate, Coefficient = 1 },
+                    new Product { Chemical = CopperMetal, Coefficient = 1 }
+                },
+                Equation = "Zn + CuSO₄ → ZnSO₄ + Cu",
+                ProductPh = 5
             },
-            Equation = "Zn + CuSO₄ → ZnSO₄ + Cu",
-            Type = "Displacement",
-            Observation = "The zinc turns reddish-brown and the blue solution becomes colourless.",
-            Explanation = "Zinc is more reactive than copper, so it replaces the copper. The blue colour goes because the copper ions become copper metal.",
-            ProductPh = 5, SolutionColor = "colourless"
-        },
-        new Reaction
-        {
-            Reactant1 = SilverNitrate, Coefficient1 = 1, Reactant2 = SodiumChloride, Coefficient2 = 1,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = SilverChloride, Coefficient = 1 },
-                new Product { Chemical = SodiumNitrate, Coefficient = 1 }
+                Id = "SilverNitrateSalt",
+                Reactant1 = SilverNitrate, Coefficient1 = 1, Reactant2 = SodiumChloride, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = SilverChloride, Coefficient = 1 },
+                    new Product { Chemical = SodiumNitrate, Coefficient = 1 }
+                },
+                Equation = "AgNO₃ + NaCl → AgCl + NaNO₃",
+                ProductPh = 7,
+                DisplayColor = Color.Gainsboro
             },
-            Equation = "AgNO₃ + NaCl → AgCl + NaNO₃",
-            Type = "Precipitation",
-            Observation = "A thick white solid forms straight away.",
-            Explanation = "Silver chloride does not dissolve in water, so it appears as a solid (a precipitate). This is the standard test for chloride ions.",
-            ProductPh = 7, SolutionColor = "colourless liquid with a white solid"
-        },
-        new Reaction
-        {
-            Reactant1 = CopperSulfate, Coefficient1 = 1, Reactant2 = SodiumHydroxide, Coefficient2 = 2,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = CopperHydroxide, Coefficient = 1 },
-                new Product { Chemical = SodiumSulfateProduct, Coefficient = 1 }
+                Id = "CopperSulfateNaOH",
+                Reactant1 = CopperSulfate, Coefficient1 = 1, Reactant2 = SodiumHydroxide, Coefficient2 = 2,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = CopperHydroxide, Coefficient = 1 },
+                    new Product { Chemical = SodiumSulfateProduct, Coefficient = 1 }
+                },
+                Equation = "CuSO₄ + 2NaOH → Cu(OH)₂ + Na₂SO₄",
+                ProductPh = 7,
+                DisplayColor = Color.LightBlue
             },
-            Equation = "CuSO₄ + 2NaOH → Cu(OH)₂ + Na₂SO₄",
-            Type = "Precipitation",
-            Observation = "A pale blue, jelly-like solid forms and the liquid loses its colour.",
-            Explanation = "Copper ions join hydroxide ions to make copper hydroxide, which does not dissolve. The colour moves from the liquid into the solid.",
-            ProductPh = 7, SolutionColor = "colourless liquid with a pale blue solid"
-        },
-        new Reaction
-        {
-            Reactant1 = LeadNitrate, Coefficient1 = 1, Reactant2 = PotassiumIodide, Coefficient2 = 2,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = LeadIodide, Coefficient = 1 },
-                new Product { Chemical = PotassiumNitrate, Coefficient = 2 }
+                Id = "LeadNitrateKI",
+                Reactant1 = LeadNitrate, Coefficient1 = 1, Reactant2 = PotassiumIodide, Coefficient2 = 2,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = LeadIodide, Coefficient = 1 },
+                    new Product { Chemical = PotassiumNitrate, Coefficient = 2 }
+                },
+                Equation = "Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃",
+                ProductPh = 7,
+                DisplayColor = Color.Gold
             },
-            Equation = "Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃",
-            Type = "Precipitation",
-            Observation = "A bright yellow solid appears instantly.",
-            Explanation = "Each lead ion needs two iodide ions to make lead iodide, which does not dissolve in cold water.",
-            ProductPh = 7, SolutionColor = "colourless liquid with a bright yellow solid"
-        },
-        new Reaction
-        {
-            Reactant1 = BariumChloride, Coefficient1 = 1, Reactant2 = SodiumSulfate, Coefficient2 = 1,
-            Products = new List<Product>
+            new Reaction
             {
-                new Product { Chemical = BariumSulfate, Coefficient = 1 },
-                new Product { Chemical = SaltProduct, Coefficient = 2 }
+                Id = "BariumChlorideSodiumSulfate",
+                Reactant1 = BariumChloride, Coefficient1 = 1, Reactant2 = SodiumSulfate, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = BariumSulfate, Coefficient = 1 },
+                    new Product { Chemical = SaltProduct, Coefficient = 2 }
+                },
+                Equation = "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
+                ProductPh = 7,
+                DisplayColor = Color.Gainsboro
             },
-            Equation = "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
-            Type = "Precipitation",
-            Observation = "A fine white solid makes the liquid cloudy.",
-            Explanation = "Barium sulfate is one of the least soluble salts there is. This is the standard test for sulfate ions.",
-            ProductPh = 7, SolutionColor = "colourless liquid with a white solid"
-        }
-    };
+            new Reaction
+            {
+                Id = "IronSulfur",
+                Reactant1 = Iron, Coefficient1 = 1, Reactant2 = Sulfur, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = IronSulfide, Coefficient = 1 }
+                },
+                Equation = "Fe + S → FeS",
+                ProductPh = 7,
+                DisplayColor = Color.FromArgb(45, 45, 45),
+                RequiresHeat = true
+            },
+            new Reaction
+            {
+                Id = "ZincSulfur",
+                Reactant1 = Zinc, Coefficient1 = 1, Reactant2 = Sulfur, Coefficient2 = 1,
+                Products = new List<Product>
+                {
+                    new Product { Chemical = ZincSulfide, Coefficient = 1 }
+                },
+                Equation = "Zn + S → ZnS",
+                ProductPh = 7,
+                DisplayColor = Color.WhiteSmoke,
+                RequiresHeat = true
+            }
+        };
 
-        // Pairs we know do not react:
+        // Pairs we know do not react (the reasons are in the Strings files):
 
         public static List<NoReaction> NoReactions = new List<NoReaction>
-    {
-        new NoReaction { Chemical1 = Copper, Chemical2 = HydrochloricAcid, Reason = "Copper is less reactive than hydrogen, so it cannot replace hydrogen in the acid." },
-        new NoReaction { Chemical1 = Copper, Chemical2 = AceticAcid, Reason = "Copper is less reactive than hydrogen, so it does not react with dilute acids." },
-        new NoReaction { Chemical1 = Copper, Chemical2 = SodiumHydroxide, Reason = "Copper does not react with alkalis such as sodium hydroxide." },
-        new NoReaction { Chemical1 = SodiumChloride, Chemical2 = PotassiumIodide, Reason = "All the possible new salts are soluble, so the ions just stay dissolved." },
-        new NoReaction { Chemical1 = SodiumChloride, Chemical2 = SodiumSulfate, Reason = "Both are soluble sodium salts. No new substance can form." }
-    };
+        {
+            new NoReaction { Id = "CopperHCl", Chemical1 = Copper, Chemical2 = HydrochloricAcid },
+            new NoReaction { Id = "CopperVinegar", Chemical1 = Copper, Chemical2 = AceticAcid },
+            new NoReaction { Id = "CopperNaOH", Chemical1 = Copper, Chemical2 = SodiumHydroxide },
+            new NoReaction { Id = "SaltKI", Chemical1 = SodiumChloride, Chemical2 = PotassiumIodide },
+            new NoReaction { Id = "SaltSodiumSulfate", Chemical1 = SodiumChloride, Chemical2 = SodiumSulfate }
+        };
 
         // Finds the reaction between two chemicals, in either order. Returns null if there isn't one.
         public static Reaction FindReaction(Chemical a, Chemical b)
@@ -619,6 +586,40 @@ namespace ChemicalSandbox
                 }
             }
             return null;
+        }
+
+        // Returns the chemicals whose name or formula contains the search text.
+        // Subscripts are turned into normal digits first, so "CuSO4" finds "CuSO₄".
+        public static List<Chemical> Search(string text)
+        {
+            List<Chemical> found = new List<Chemical>();
+            string search = Plain(text.Trim());
+            foreach (Chemical chemical in Chemicals)
+            {
+                if (Plain(chemical.Name).IndexOf(search, StringComparison.OrdinalIgnoreCase) >= 0 ||
+                    Plain(chemical.Formula).IndexOf(search, StringComparison.OrdinalIgnoreCase) >= 0)
+                {
+                    found.Add(chemical);
+                }
+            }
+            return found;
+        }
+
+        // Makes text easy to compare: subscripts become normal digits,
+        // and accents are removed so "acido" finds "Ácido" and "electricite" finds "électricité".
+        static string Plain(string text)
+        {
+            string subscripts = "₀₁₂₃₄₅₆₇₈₉";
+            for (int i = 0; i < 10; i++)
+                text = text.Replace(subscripts[i].ToString(), i.ToString());
+
+            StringBuilder plain = new StringBuilder();
+            foreach (char c in text.Normalize(NormalizationForm.FormD))
+            {
+                if (CharUnicodeInfo.GetUnicodeCategory(c) != UnicodeCategory.NonSpacingMark)
+                    plain.Append(c);
+            }
+            return plain.ToString();
         }
     }
 }
