@@ -20,6 +20,10 @@ namespace ChemicalSandbox
 
         private void Form1_Load(object sender, EventArgs e)
         {
+            // Apply the look of the app (colours, fonts, rounded corners).
+            MixButton.Tag = "primary";   // black main-action button
+            Theme.Apply(this);
+
             Chemical1Box.Items.AddRange(ChemicalData.Chemicals.ToArray());
             Chemical2Box.Items.AddRange(ChemicalData.Chemicals.ToArray());
             Chemical1Box.SelectedItem = ChemicalData.HydrochloricAcid;
@@ -195,8 +199,8 @@ namespace ChemicalSandbox
         {
             ResultBox.Text = "";
             ColorBox.Text = "";
-            ColorBox.BackColor = SystemColors.Control;
-            ColorBox.ForeColor = SystemColors.ControlText;
+            ColorBox.BackColor = Theme.Surface;
+            ColorBox.ForeColor = Theme.Text;
             showingLastMix = false;
         }
 
